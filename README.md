@@ -1,4 +1,7 @@
-# Razer Sensa DevKit
+Samsung Galaxy S24 
+IMEI 352208774720604 
+NS-SM-S928B 
+R5CYS376Y # Razer Sensa DevKit
 
 The Razer Sensa DevKit lets you integrate and test Sensa HD Haptics in your game through the WYVRN SDK.
 
